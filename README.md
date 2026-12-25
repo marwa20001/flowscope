@@ -1,8 +1,10 @@
-# flowscope
+# FlowScope: Network Packet Analyser
+
+[![tests](https://github.com/marwa20001/flowscope/actions/workflows/tests.yml/badge.svg)](https://github.com/marwa20001/flowscope/actions/workflows/tests.yml)
 
 A packet-capture analyser written in **pure Python** (standard library only). It reads `.pcap` files, decodes Ethernet, 802.1Q VLAN, IPv4, TCP, UDP and ICMP headers byte by byte, groups packets into bidirectional flows, and flags three classic attack patterns: **port scans, host sweeps and SYN floods**.
 
-I wrote it to understand what tools like Wireshark, Zeek and NetFlow collectors do underneath, without hiding the protocol details behind a library.
+It shows what tools like Wireshark, Zeek and NetFlow collectors do underneath, without hiding the protocol details behind a library.
 
 ## Features
 
